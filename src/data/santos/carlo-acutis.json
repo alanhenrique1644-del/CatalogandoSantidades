@@ -1,0 +1,49 @@
+{
+  "id": "carlo-acutis",
+  "order": 2,
+  "name": "São Carlo Acutis",
+  "short": "Carlo Acutis",
+  "banner": {
+    "subtitle": "O jovem da Eucaristia",
+    "quote": "A Eucaristia é a autoestrada para o céu.",
+    "source": "https://www.vatican.va/content/francesco/pt/messages/youth/documents/papa-francesco_20240829_messaggio-giovani_2024.html"
+  },
+  "image": "carlo",
+  "hover": "carlo-hover",
+  "years": "1991 — 2006",
+  "categories": ["jovens"],
+  "tags": ["Jovem", "Santo"],
+  "place": "Londres, Reino Unido",
+  "feast": "12 de outubro",
+  "subtitle": "Uma vida voltada para a Eucaristia",
+  "description": "Um adolescente que uniu a fé, a amizade e a tecnologia para compartilhar sua devoção à Eucaristia.",
+  "color": "#d7d4b6",
+  "height": 300,
+  "sections": [
+    {
+      "id": "historia",
+      "title": "Fé no dia a dia",
+      "paragraphs": [
+        "Carlo Acutis foi um adolescente italiano que encontrou na Eucaristia o centro da sua vida. Em sua rotina havia espaço para os estudos, os amigos, a informática e a atenção às pessoas que precisavam de ajuda.",
+        "Seus conhecimentos de tecnologia se tornaram um meio de evangelização: ele organizou um projeto sobre os milagres eucarísticos para compartilhar esse patrimônio de fé pela internet."
+      ],
+      "artwork": "carlo"
+    },
+    {
+      "id": "legado",
+      "title": "Um chamado para a juventude",
+      "paragraphs": [
+        "Carlo morreu em 2006, aos 15 anos. Em 7 de setembro de 2025, foi canonizado pelo Papa Leão XIV, junto de Pier Giorgio Frassati.",
+        "Seu testemunho convida os jovens a viver a fé de forma concreta, nas pequenas escolhas e no cuidado com os outros."
+      ],
+      "artwork": "carlo"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Santa Sé · Homilia da canonização, 7 de setembro de 2025",
+      "url": "https://press.vatican.va/content/leo-xiv/pt/homilies/2025/documents/20250907-omelia-frassati-acutis.html"
+    }
+  ],
+  "popularOrder": 2
+}

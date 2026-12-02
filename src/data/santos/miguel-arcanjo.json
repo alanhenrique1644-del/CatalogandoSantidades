@@ -1,0 +1,40 @@
+{
+  "id": "miguel-arcanjo",
+  "order": 3,
+  "name": "São Miguel Arcanjo",
+  "short": "Miguel Arcanjo",
+  "banner": {
+    "subtitle": "Defensor do povo de Deus",
+    "quote": "Quem é como Deus?",
+    "credit": "Frase da capa · Significado do nome Miguel.",
+    "focalPoint": "52% 19%"
+  },
+  "image": "miguel",
+  "years": "Tradição bíblica",
+  "categories": [],
+  "tags": ["Arcanjo"],
+  "subtitle": "Quem como Deus?",
+  "place": "Sagrada Escritura",
+  "feast": "29 de setembro",
+  "description": "O arcanjo lembrado pela tradição cristã como defensor do povo de Deus e sinal da vitória do bem.",
+  "color": "#b9c0a2",
+  "height": 440,
+  "sections": [
+    {
+      "id": "historia",
+      "title": "Um nome que aponta para Deus",
+      "paragraphs": [
+        "O nome Miguel significa “Quem é como Deus?”. Presente nas Escrituras, o arcanjo ocupa um lugar especial na devoção católica como defensor do povo de Deus.",
+        "Sua história pertence à tradição bíblica, e não a uma biografia humana. A Igreja celebra os arcanjos Miguel, Gabriel e Rafael em 29 de setembro."
+      ],
+      "artwork": "miguel"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Vatican News · São Miguel Arcanjo",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/09/29/sao-miguel-arcanjo.html"
+    }
+  ],
+  "popularOrder": 1
+}

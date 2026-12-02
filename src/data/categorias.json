@@ -1,0 +1,262 @@
+[
+  {
+    "id": "jovens",
+    "name": "Jovens",
+    "image": "categories/jovens",
+    "titleFont": "Badaboom",
+    "accent": "#ffa1aa",
+    "ink": "#47202b",
+    "labels": [
+      "Jovem"
+    ],
+    "tagBackground": "linear-gradient(90deg, #ff809e, #ffdf9e)",
+    "tagInk": "#ffffff",
+    "tagIcon": "category-icons/jovens"
+  },
+  {
+    "id": "papas",
+    "name": "Papas",
+    "image": "categories/papas",
+    "titleFont": "Cinzel",
+    "accent": "#e8cba8",
+    "ink": "#452620",
+    "labels": [
+      "Papa"
+    ],
+    "tagBackground": "#fefefe",
+    "tagInk": "#452620",
+    "tagIcon": "category-icons/papas"
+  },
+  {
+    "id": "martires",
+    "name": "Mártires",
+    "image": "categories/martires",
+    "titleFont": "Spectral",
+    "accent": "#e4887e",
+    "ink": "#fff1db",
+    "labels": [
+      "Mártir"
+    ],
+    "tagBackground": "#980000",
+    "tagInk": "#fff4df",
+    "tagIcon": "category-icons/martires"
+  },
+  {
+    "id": "apostolos",
+    "name": "Apóstolos",
+    "image": "categories/apostolos",
+    "titleFont": "Alegreya SC",
+    "accent": "#f1cc84",
+    "ink": "#442815",
+    "labels": [
+      "Apóstolo"
+    ],
+    "tagBackground": "#fff0b5",
+    "tagInk": "#442815",
+    "tagIcon": "category-icons/apostolos"
+  },
+  {
+    "id": "doutores",
+    "name": "Doutores",
+    "image": "categories/doutores",
+    "titleFont": "STIX Two Text",
+    "accent": "#e0d3bb",
+    "ink": "#322821",
+    "labels": [
+      "Doutor",
+      "Doutora"
+    ],
+    "tagBackground": "#fefefe",
+    "tagInk": "#322821",
+    "tagIcon": "category-icons/doutores"
+  },
+  {
+    "id": "confessores",
+    "name": "Confessores",
+    "image": "categories/confessores",
+    "titleFont": "Cardo",
+    "accent": "#ebdb9c",
+    "ink": "#fff3ce",
+    "labels": [
+      "Confessor",
+      "Confessora"
+    ],
+    "tagBackground": "#000000",
+    "tagInk": "#fff3ce",
+    "tagIcon": "category-icons/confessores"
+  },
+  {
+    "id": "titulos-marianos",
+    "name": "Títulos marianos",
+    "image": "categories/titulos-marianos",
+    "titleFont": "Cormorant Garamond",
+    "accent": "#efb86b",
+    "ink": "#3c281b",
+    "labels": [
+      "Título mariano"
+    ],
+    "tagBackground": "#d4961e",
+    "tagInk": "#3c281b",
+    "tagIcon": "category-icons/titulos-marianos"
+  },
+  {
+    "id": "virgens",
+    "name": "Virgens",
+    "image": "categories/virgens",
+    "titleFont": "Water Brush",
+    "accent": "#eeb4c5",
+    "ink": "#652c42",
+    "labels": [
+      "Virgem"
+    ],
+    "tagBackground": "#fcadb6",
+    "tagInk": "#652c42",
+    "tagIcon": "category-icons/virgens"
+  },
+  {
+    "id": "beatos",
+    "name": "Beatos",
+    "image": "categories/beatos",
+    "titleFont": "Lora",
+    "accent": "#d7a87b",
+    "ink": "#fff2dc",
+    "labels": [
+      "Beato",
+      "Beata"
+    ],
+    "tagBackground": "#522b0f",
+    "tagInk": "#ffffff",
+    "tagIcon": "category-icons/beatos"
+  },
+  {
+    "id": "portadores-da-paixao",
+    "name": "Portadores da Paixão",
+    "image": "categories/portadores-da-paixao",
+    "titleFont": "Crimson Text",
+    "accent": "#f0b072",
+    "ink": "#3f2112",
+    "labels": [
+      "Portador da Paixão",
+      "Portadora da Paixão"
+    ],
+    "tagBackground": "#cd6a00",
+    "tagInk": "#3f2112",
+    "tagIcon": "category-icons/portadores-da-paixao"
+  },
+  {
+    "id": "padres",
+    "name": "Padres",
+    "image": "categories/padres",
+    "titleFont": "Gentium Plus",
+    "accent": "#b2cf84",
+    "ink": "#183722",
+    "labels": [
+      "Padre"
+    ],
+    "tagBackground": "#63b852",
+    "tagInk": "#183722",
+    "tagIcon": "category-icons/padres"
+  },
+  {
+    "id": "bispos",
+    "name": "Bispos",
+    "image": "categories/bispos",
+    "titleFont": "Baskervville",
+    "accent": "#e5d978",
+    "ink": "#4b3b16",
+    "labels": [
+      "Bispo"
+    ],
+    "tagBackground": "#fef301",
+    "tagInk": "#4b3b16",
+    "tagIcon": "category-icons/bispos"
+  },
+  {
+    "id": "guerreiros",
+    "name": "Guerreiros",
+    "image": "categories/guerreiros",
+    "titleFont": "Vollkorn",
+    "accent": "#eb9c91",
+    "ink": "#fff2db",
+    "labels": [
+      "Guerreiro",
+      "Guerreira"
+    ],
+    "tagBackground": "linear-gradient(180deg, #771b1e, #ed2224)",
+    "tagInk": "#fff2db",
+    "tagIcon": "category-icons/guerreiros"
+  },
+  {
+    "id": "patristica",
+    "name": "Patrística",
+    "image": "categories/patristica",
+    "titleFont": "EB Garamond",
+    "accent": "#eba479",
+    "ink": "#3e1b0d",
+    "labels": [
+      "Patrística"
+    ],
+    "tagBackground": "#fe4d02",
+    "tagInk": "#3e1b0d",
+    "tagIcon": "category-icons/patristica"
+  },
+  {
+    "id": "missionarios",
+    "name": "Missionários",
+    "image": "categories/missionarios",
+    "titleFont": "Contrail",
+    "accent": "#c2c9b3",
+    "ink": "#26372b",
+    "labels": [
+      "Missionário",
+      "Missionária"
+    ],
+    "tagBackground": "#adadad",
+    "tagInk": "#26372b",
+    "tagIcon": "category-icons/missionarios"
+  },
+  {
+    "id": "casados",
+    "name": "Casados",
+    "image": "categories/casados",
+    "titleFont": "Great Vibes",
+    "accent": "#f0c6a8",
+    "ink": "#422418",
+    "labels": [
+      "Casado",
+      "Casada"
+    ],
+    "tagBackground": "#c3855c",
+    "tagInk": "#422418",
+    "tagIcon": "category-icons/casados"
+  },
+  {
+    "id": "religiosos",
+    "name": "Religiosos",
+    "image": "categories/religiosos",
+    "titleFont": "Alegreya",
+    "accent": "#ded3b6",
+    "ink": "#393026",
+    "labels": [
+      "Religioso",
+      "Religiosa"
+    ],
+    "tagBackground": "#fefefe",
+    "tagInk": "#393026",
+    "tagIcon": "category-icons/religiosos"
+  },
+  {
+    "id": "governantes",
+    "name": "Governantes",
+    "image": "categories/governantes",
+    "titleFont": "Playfair Display",
+    "accent": "#92d3be",
+    "ink": "#123d39",
+    "labels": [
+      "Governante"
+    ],
+    "tagBackground": "#00fed8",
+    "tagInk": "#123d39",
+    "tagIcon": "category-icons/governantes"
+  }
+]

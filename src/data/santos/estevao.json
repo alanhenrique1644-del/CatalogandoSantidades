@@ -1,0 +1,38 @@
+{
+  "id": "estevao",
+  "order": 6,
+  "name": "Santo Estêvão",
+  "short": "Estêvão",
+  "image": "estevao",
+  "years": "Século I",
+  "banner": {
+    "subtitle": "O primeiro mártir",
+    "quote": "Senhor Jesus, recebe o meu espírito.",
+    "credit": "Frase da capa · Atos 7,59."
+  },
+  "categories": ["martires"],
+  "tags": ["Mártir", "Diácono"],
+  "place": "Jerusalém",
+  "feast": "26 de dezembro",
+  "subtitle": "A coragem de testemunhar e perdoar",
+  "description": "Primeiro mártir cristão, lembrado pela fidelidade ao Evangelho e pelo perdão aos seus perseguidores.",
+  "color": "#c9c3a4",
+  "height": 320,
+  "sections": [
+    {
+      "id": "historia",
+      "title": "Fidelidade e perdão",
+      "paragraphs": [
+        "Estêvão foi um dos sete escolhidos pelos apóstolos para colaborar no serviço da comunidade. Os Atos dos Apóstolos narram sua fé e seu testemunho em Jerusalém.",
+        "Reconhecido como o primeiro mártir cristão, ele é recordado também pelo perdão oferecido aos seus perseguidores. Sua festa é celebrada em 26 de dezembro."
+      ],
+      "artwork": "estevao"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Vatican News · Santo Estêvão",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/26/s--estevao--primeiro-martir.html"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "agostinho",
+  "order": 5,
+  "name": "Santo Agostinho",
+  "short": "Agostinho",
+  "image": "agostinho",
+  "years": "354 — 430",
+  "banner": {
+    "subtitle": "Bispo de Hipona",
+    "quote": "O nosso coração está inquieto, enquanto não repousa em Ti.",
+    "credit": "Frase da capa · Confissões, livro I.",
+    "source": "https://www.vatican.va/content/john-paul-ii/pt/letters/1994/documents/hf_jp-ii_let_02021994_families.html"
+  },
+  "categories": ["doutores", "bispos", "patristica", "religiosos"],
+  "tags": ["Doutor", "Bispo"],
+  "place": "Tagaste, norte da África",
+  "feast": "28 de agosto",
+  "subtitle": "Um coração à procura da verdade",
+  "description": "Bispo de Hipona e doutor da Igreja. Uma busca pela verdade que atravessou os séculos.",
+  "color": "#c5aa74",
+  "height": 400,
+  "sections": [
+    {
+      "id": "historia",
+      "title": "Da busca ao encontro",
+      "paragraphs": [
+        "Agostinho nasceu em Tagaste, no norte da África, em 354. Sua trajetória foi marcada pela busca de respostas e por uma profunda transformação interior.",
+        "Os sermões de Santo Ambrósio tiveram importância em seu caminho. Mais tarde, como bispo de Hipona, dedicou sua vida à comunidade cristã e à reflexão sobre a fé. Suas obras continuam a fazer parte do patrimônio espiritual e intelectual da Igreja."
+      ],
+      "artwork": "agostinho"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Vatican News · Santo Agostinho",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/08/28/s--agostinho--bispo-de-hipona-e-doutor-da-igreja.html"
+    }
+  ],
+  "popularOrder": 6
+}

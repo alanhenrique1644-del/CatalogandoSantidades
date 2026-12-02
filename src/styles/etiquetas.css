@@ -1,0 +1,79 @@
+/* Cada categoria define as cores em src/data/categorias.json. */
+.category-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+}
+.category-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 142px;
+  max-width: 100%;
+  padding: 6px 14px;
+  gap: 7px;
+  height: 44px;
+  line-height: 1;
+  background: var(--tag-background);
+  color: var(--tag-ink);
+  border: 1px solid var(--tag-border);
+  outline: 1px solid #ffffff70;
+  outline-offset: -3px;
+  border-radius: 0;
+  box-shadow: 4px 4px 0 #0003;
+  font:
+    bold clamp(1.05rem, 1.5vw, 1.65rem)/1 Georgia,
+    serif;
+  text-shadow: 0 1px 2px #0003;
+  text-decoration: none;
+  transition:
+    translate 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+.category-tag-icon {
+  display: block;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+.category-tag > span {
+  display: block;
+}
+.category-tag:is(:hover, :focus-visible) {
+  filter: brightness(1.07);
+  text-decoration: none;
+}
+.category-tag:active {
+  box-shadow: 2px 2px 0 #0003;
+}
+.card-tags {
+  justify-content: center;
+}
+.card-tags .category-tag {
+  min-width: 115px;
+  min-height: 40px;
+  padding-inline: 10px;
+  height: 40px;
+  font-size: 1.05rem;
+}
+@media (max-width: 650px) {
+  .reading-tags {
+    justify-content: flex-start;
+  }
+  .category-tag {
+    min-width: 124px;
+    font-size: 1.15rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .category-tag {
+    transition: none;
+  }
+  .category-tag:is(:hover, :focus-visible, :active) {
+    translate: none;
+  }
+}

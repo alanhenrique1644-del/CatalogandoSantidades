@@ -1,0 +1,273 @@
+/* Peças desenhadas no Canva: a tipografia continua selecionável sobre a faixa. */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(16px, 2vw, 32px);
+  row-gap: clamp(15px, 1.8vw, 26px);
+}
+.category-button {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-width: 0;
+  aspect-ratio: 1043 / 330;
+  color: var(--tile-ink);
+  border-radius: 10px;
+  outline-offset: 4px;
+  animation: category-in 0.48s both;
+  animation-delay: var(--delay, 0s);
+}
+.category-button > img {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  transition:
+    translate 0.28s ease-out,
+    filter 0.28s ease-out;
+}
+.category-button > span {
+  display: block;
+  margin: 0 13% 1.1% 30%;
+  text-align: center;
+  font: 650 clamp(1.18rem, 1.7vw, 1.6rem)/1.08 var(--serif);
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+  transition: translate 0.28s ease-out;
+}
+.category-button::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset: 4.5% 2.5% 9% 1%;
+  border-radius: 8px;
+  background: linear-gradient(
+    108deg,
+    transparent 37%,
+    #fff4cc40 48%,
+    #fff9df73 50%,
+    transparent 62%
+  );
+  background-size: 330% 100%;
+  background-position: 110% 0;
+  opacity: 0;
+}
+@keyframes light-on-paper {
+  0% {
+    background-position: 105% 0;
+    opacity: 0;
+  }
+  22%,
+  70% {
+    opacity: 0.78;
+  }
+  100% {
+    background-position: -8% 0;
+    opacity: 0;
+  }
+}
+.category-button:focus-visible > img {
+  translate: 0 -3px;
+  filter: drop-shadow(0 5px 3px #0005);
+}
+.category-button:focus-visible > span {
+  translate: 0 -3px;
+}
+.category-button:focus-visible::after {
+  animation: light-on-paper 0.85s ease-in-out;
+}
+@media (hover: hover) {
+  .category-button:hover > img {
+    translate: 0 -3px;
+    filter: drop-shadow(0 5px 3px #0005);
+  }
+  .category-button:hover > span {
+    translate: 0 -3px;
+  }
+  .category-button:hover::after {
+    animation: light-on-paper 0.85s ease-in-out;
+  }
+}
+.category-button:active > img,
+.category-button:active > span {
+  translate: 0 1px;
+}
+.categories-hero {
+  background:
+    linear-gradient(90deg, #11130fe6, #131310a6),
+    url('/assets/basilica.webp') center 40% / cover;
+  border-bottom: 1px solid #d8c19430;
+}
+.categories-hero .shell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding-block: clamp(34px, 5vw, 80px);
+}
+.categories-hero h1 {
+  font-size: clamp(3.2rem, 6.3vw, 6rem);
+  line-height: 1;
+}
+.category-search {
+  width: min(100%, 340px);
+}
+.categories-body {
+  padding-block: clamp(30px, 4vw, 64px) clamp(58px, 7vw, 105px);
+}
+.categories-body .result-count {
+  margin-top: 0;
+}
+
+/* A cor e a família do título vêm da ficha em src/data/categorias.json. */
+.category-page {
+  position: relative;
+  isolation: isolate;
+  background: #15130f;
+}
+.category-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, #15120e80, #15120eb8 57%, #15130f 100%),
+    linear-gradient(90deg, #17140f78, #18160d75 55%, #17140f78),
+    url('/assets/library.webp') center 33% / cover no-repeat;
+}
+.category-layout {
+  padding-block: clamp(42px, 5.5vw, 80px) clamp(70px, 8vw, 115px);
+}
+.category-masthead {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 2.5vw, 36px);
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+.category-emblem {
+  position: relative;
+  flex-shrink: 0;
+  width: clamp(68px, 8vw, 112px);
+  aspect-ratio: 0.9;
+  border-radius: 50% 50% 4px 4px;
+  overflow: hidden;
+  border: 1px solid var(--category-accent);
+  outline: 1px solid color-mix(in srgb, var(--category-accent), transparent 54%);
+  outline-offset: 4px;
+  background: #2d251d;
+  box-shadow: 0 6px 16px #0004;
+}
+.category-emblem img {
+  position: absolute;
+  left: -20%;
+  top: -14%;
+  width: 429%;
+  height: 134%;
+  max-width: none;
+}
+.category-masthead h1 {
+  color: var(--category-accent);
+  font-family: var(--category-title-font), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(3.3rem, 7.6vw, 7rem);
+  line-height: 1.13;
+  letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  text-shadow: 0 3px 16px #140e0cbf;
+}
+.category-page[data-category='jovens'] h1 {
+  letter-spacing: 0.015em;
+  background: linear-gradient(110deg, #ffa8c8 10%, #ffe6a1 84%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+}
+.category-page[data-category='casados'] h1,
+.category-page[data-category='virgens'] h1 {
+  line-height: 1.3;
+}
+.category-page .saint-cards-grid {
+  margin-top: clamp(42px, 5vw, 72px);
+}
+.category-empty > p {
+  text-align: center;
+  margin: clamp(26px, 3vw, 42px) 0 0;
+  color: #f5ecdb;
+  font: 400 clamp(1.12rem, 1.8vw, 1.45rem)/1.55 var(--serif);
+}
+.available-categories {
+  max-width: 1050px;
+  padding-top: clamp(30px, 4vw, 50px);
+  margin: clamp(40px, 6vw, 84px) auto 0;
+  border-top: 1px solid #d3ba8d52;
+}
+.available-categories h2 {
+  font: 500 clamp(1.7rem, 2.5vw, 2.3rem)/1.2 var(--serif);
+  margin-bottom: 25px;
+  letter-spacing: -0.035em;
+}
+@media (max-width: 900px) {
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .available-categories .category-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .category-grid,
+  .available-categories .category-grid {
+    grid-template-columns: 1fr;
+  }
+  .category-grid {
+    gap: 14px;
+  }
+  .category-button,
+  .category-grid {
+    width: min(100%, 440px);
+    margin-inline: auto;
+  }
+  .category-button > span {
+    font-size: clamp(1.2rem, 5.4vw, 1.6rem);
+  }
+  .category-masthead {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+  .category-masthead h1 {
+    font-size: clamp(3rem, 12vw, 4.5rem);
+  }
+  .category-emblem {
+    width: 68px;
+  }
+  .available-categories h2 {
+    text-align: center;
+  }
+  .categories-hero .shell {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .category-button,
+  .category-button::after {
+    animation: none !important;
+  }
+  .category-button:is(:hover, :focus-visible) > img,
+  .category-button:is(:hover, :focus-visible) > span {
+    translate: none;
+  }
+}
+.category-no-results {
+  padding-block: 15px 35px;
+  font: 1.35rem/1.45 var(--serif);
+}

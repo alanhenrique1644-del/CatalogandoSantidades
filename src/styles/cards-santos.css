@@ -1,0 +1,158 @@
+.saint-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 355px));
+  gap: 45px;
+  justify-content: center;
+}
+.saint-tilted {
+  aspect-ratio: 0.645;
+}
+.saint-tilted .tilted-card__body {
+  position: absolute;
+  inset: 0;
+}
+.saint-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 23px 23px 21px;
+  color: #28241f;
+  background: linear-gradient(125deg, var(--card-accent, #efbdcb), #fff1af);
+  border: 1px solid #fff8;
+  border-radius: 14px;
+}
+.saint-card-link {
+  display: block;
+}
+.card-portrait {
+  aspect-ratio: 1.17;
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px #0002;
+}
+.card-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 27%;
+  transition:
+    opacity 0.8s,
+    transform 1s;
+}
+.portrait-hover {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+.saint-card:hover .portrait-hover,
+.saint-card:focus-within .portrait-hover {
+  opacity: 1;
+}
+.saint-card:hover .card-portrait img {
+  transform: scale(1.035);
+}
+.portrait-corner {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 31px;
+  height: 31px;
+  border: 1px solid #ffffff5c;
+  border-radius: 50%;
+  background: #0007;
+  color: #fff;
+  display: grid;
+  place-items: center;
+}
+.saint-card h2 {
+  font-size: 1.55rem;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  margin-top: 20px;
+  text-align: center;
+  color: #4e351d;
+  font-weight: 600;
+}
+.card-tags {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-block: 13px;
+}
+.saint-card > p {
+  font:
+    1rem/1.5 Contrail,
+    Arial,
+    sans-serif;
+  color: #514431;
+  margin-top: 1px;
+}
+.card-read {
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border-top: 1px solid #66412224;
+  margin-top: auto;
+  padding-top: 15px;
+  color: #694522;
+}
+.card-read:hover {
+  color: #21150f;
+  text-decoration: underline;
+}
+@keyframes category-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 1150px) {
+  .saint-tilted {
+    aspect-ratio: 0.62;
+  }
+  .saint-cards-grid {
+    gap: 35px;
+  }
+}
+@media (max-width: 700px) {
+  .saint-cards-grid {
+    grid-template-columns: minmax(0, 350px);
+    gap: 30px;
+  }
+  .saint-tilted {
+    aspect-ratio: 0.65;
+  }
+  .saint-card {
+    padding: 22px;
+  }
+  .saint-card h2 {
+    font-size: 1.5rem;
+  }
+  .saint-card > p {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 380px) {
+  .saint-card {
+    padding: 18px;
+  }
+  .saint-tilted {
+    aspect-ratio: 0.59;
+  }
+}
+@media (hover: none) {
+  .card-read {
+    padding-top: 13px;
+  }
+}
+.portrait-corner img {
+  width: 16px;
+  height: 16px;
+}

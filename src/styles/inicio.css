@@ -1,0 +1,682 @@
+.hero {
+  isolation: isolate;
+  position: relative;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+  background: #11120f;
+}
+.hero-backdrop {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      #10110f 0%,
+      #10110fed 28%,
+      #10110f99 70%,
+      #10110fd9 100%
+    ),
+    linear-gradient(0deg, #10110f 0%, transparent 45%),
+    url('/assets/basilica.webp') center 35% / cover no-repeat;
+  opacity: 0.65;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+  padding-block: 75px 82px;
+  min-height: 690px;
+}
+.hero h1 {
+  font-size: clamp(3.4rem, 5.8vw, 5.65rem);
+  line-height: 1.04;
+  letter-spacing: -0.055em;
+  margin-top: 28px;
+}
+.hero h1 em {
+  white-space: nowrap;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 32px;
+}
+.hero-art {
+  height: 505px;
+  position: relative;
+  width: 100%;
+  max-width: 535px;
+  margin: auto;
+  isolation: isolate;
+}
+.art-main {
+  position: absolute;
+  top: 20px;
+  left: 13%;
+  width: 62%;
+  height: 455px;
+  border-radius: 48% 48% 6px 6px;
+  overflow: hidden;
+  border: 1px solid #d1b47a99;
+  padding: 7px;
+  background: #161712;
+  box-shadow: 0 24px 70px #0006;
+  transition: transform 0.6s;
+}
+.art-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 48% 48% 2px 2px;
+}
+.art-main:after {
+  content: '';
+  position: absolute;
+  inset: 60% 7px 7px;
+  background: linear-gradient(transparent, #000a);
+  border-radius: 0 0 3px 3px;
+}
+.art-main > span {
+  position: absolute;
+  bottom: 25px;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  text-align: center;
+  font: italic 0.94rem var(--serif);
+  color: #f6e7ca;
+}
+.art-main:hover {
+  transform: translateY(-7px);
+}
+.art-small {
+  position: absolute;
+  border-radius: 7px;
+  border: 1px solid #d1b47a70;
+  padding: 6px;
+  background: #1b1c16;
+  box-shadow: 0 20px 35px #0007;
+  transition: transform 0.55s;
+}
+.art-small img {
+  width: 100%;
+  height: calc(100% - 25px);
+  object-fit: cover;
+  object-position: center 26%;
+  border-radius: 3px;
+}
+.art-small > span {
+  display: block;
+  font: 0.7rem/1 var(--serif);
+  padding-top: 9px;
+  text-align: center;
+  color: #e8ddc7;
+}
+.art-carlo {
+  top: 45px;
+  right: 0;
+  width: 31%;
+  height: 205px;
+  transform: rotate(8deg);
+}
+.art-carlo:hover {
+  transform: rotate(2deg) translateY(-8px);
+}
+.art-sandra {
+  bottom: 0;
+  left: 0;
+  width: 35%;
+  height: 215px;
+  transform: rotate(-7deg);
+}
+.art-sandra:hover {
+  transform: rotate(-1deg) translateY(-8px);
+}
+.orbit {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid #c1a15a20;
+  width: 94%;
+  height: 95%;
+  border-radius: 50%;
+  left: 3%;
+  top: 3%;
+  transform: rotate(-20deg);
+}
+.orbit-two {
+  width: 106%;
+  height: 80%;
+  top: 15%;
+  left: -3%;
+  transform: rotate(25deg);
+}
+.hero-star {
+  position: absolute;
+  color: var(--gold);
+  font-family: var(--serif);
+  animation: star-breathe 5s ease-in-out infinite;
+}
+.star-one {
+  right: 20%;
+  top: 0;
+  font-size: 32px;
+}
+.star-two {
+  left: 4%;
+  top: 32%;
+  font-size: 19px;
+}
+.home-categories {
+  background: linear-gradient(100deg, #181a13, #13150f);
+  border-block: 1px solid var(--line);
+}
+.home-categories .section-heading {
+  align-items: center;
+}
+@keyframes star-breathe {
+  50% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+}
+@media (min-width: 1600px) {
+  .hero-grid {
+    min-height: 745px;
+    padding-block: 95px;
+  }
+  .hero h1 {
+    font-size: 5.8rem;
+  }
+  .hero-art {
+    max-width: 560px;
+  }
+  .hero-grid {
+    gap: 80px;
+  }
+}
+@media (max-width: 1150px) {
+  .hero-grid {
+    gap: 28px;
+    min-height: 650px;
+  }
+  .hero h1 {
+    font-size: 4.5rem;
+  }
+  .hero-art {
+    height: 450px;
+  }
+  .art-main {
+    height: 400px;
+  }
+  .art-carlo {
+    height: 180px;
+  }
+  .art-sandra {
+    height: 190px;
+  }
+}
+@media (max-width: 900px) {
+  .hero-grid {
+    gap: 20px;
+    padding-block: 60px 70px;
+    min-height: 590px;
+  }
+  .hero h1 {
+    font-size: 3.85rem;
+  }
+  .hero-art {
+    height: 390px;
+  }
+  .art-main {
+    height: 350px;
+  }
+  .art-sandra {
+    height: 165px;
+    width: 37%;
+    bottom: -7px;
+  }
+  .art-carlo {
+    height: 155px;
+    width: 32%;
+    top: 45px;
+  }
+  .hero-actions {
+    gap: 10px;
+  }
+}
+@media (max-width: 700px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    padding-block: 48px 45px;
+    gap: 35px;
+  }
+  .hero h1 {
+    font-size: clamp(3.4rem, 11vw, 5rem);
+    margin-top: 22px;
+    line-height: 1.05;
+  }
+  .hero h1 em {
+    white-space: normal;
+  }
+  .hero-actions {
+    margin-top: 26px;
+    gap: 12px;
+  }
+  .hero-art {
+    max-width: 440px;
+    width: 96%;
+    height: 410px;
+    margin-top: 8px;
+  }
+  .art-main {
+    width: 61%;
+    height: 375px;
+    left: 18%;
+    top: 0;
+  }
+  .art-carlo {
+    width: 29%;
+    height: 170px;
+    top: 40px;
+    right: 0;
+  }
+  .art-sandra {
+    width: 33%;
+    height: 185px;
+    bottom: 0;
+    left: 0;
+  }
+  .star-one {
+    right: 18%;
+    top: -10px;
+  }
+  .star-two {
+    left: 6%;
+    top: 25%;
+  }
+  .hero-backdrop {
+    background:
+      linear-gradient(180deg, #10110fbb, #10110fe5 42%, #10110f99 75%, #10110f),
+      url('/assets/basilica.webp') 40% top/auto 100% no-repeat;
+  }
+  .home-categories .section-heading {
+    align-items: flex-start;
+  }
+}
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 3.2rem;
+  }
+  .hero-art {
+    height: 350px;
+  }
+  .art-main {
+    height: 320px;
+  }
+  .art-carlo {
+    height: 145px;
+  }
+  .art-sandra {
+    height: 155px;
+  }
+  .art-small > span {
+    font-size: 0.57rem;
+  }
+}
+.art-main > span {
+  left: 29%;
+  font-size: 0.8rem;
+  padding-right: 9px;
+}
+@media (max-width: 700px) {
+  .art-main > span {
+    left: 18%;
+    font-size: 0.6rem;
+  }
+}
+.hero-grid {
+  min-height: clamp(540px, 45vw, 710px);
+  padding-block: clamp(28px, 4vw, 72px);
+}
+.hero-copy h1 {
+  margin: 0;
+}
+.hero-actions {
+  gap: 18px;
+  margin-top: 32px;
+}
+.illustrated-action {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 240px;
+  min-height: 78px;
+  padding: 7px 16px 7px 7px;
+  gap: 15px;
+  border: 1px solid #e3c68a;
+  border-radius: 9px;
+  outline: 1px solid #d8bc7a80;
+  outline-offset: 4px;
+  box-shadow:
+    inset 0 0 0 3px #17130e,
+    3px 5px 0 #0006;
+  background: linear-gradient(120deg, #795426, #30251b);
+  color: #fff8e9;
+  transition:
+    transform 0.3s,
+    filter 0.3s,
+    box-shadow 0.3s;
+}
+.illustrated-action img {
+  width: 61px;
+  height: 61px;
+  object-fit: cover;
+  object-position: 50% 22%;
+  border-radius: 5px;
+  border: 1px solid #e4cc94;
+}
+.illustrated-action span {
+  font:
+    bold 1.35rem/1.15 Georgia,
+    serif;
+  text-shadow: 0 2px 3px #0008;
+}
+.action-categories {
+  background: linear-gradient(115deg, #ece3c2, #b99a5d);
+  color: #30231a;
+}
+.action-categories span {
+  text-shadow: 0 1px 0 #fff7;
+}
+.illustrated-action:hover {
+  transform: translateY(-3px) rotate(-0.5deg);
+  filter: brightness(1.12);
+  box-shadow:
+    inset 0 0 0 3px #17130e,
+    4px 9px 0 #0005;
+}
+.home-mosaic {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 12% 38%, #48373335, transparent 40%),
+    radial-gradient(ellipse at 85% 65%, #234b4f30, transparent 40%);
+}
+.mosaic-windows .masonry__item {
+  --glass: #bd665e;
+  --glass-shadow: #4e171d;
+}
+.mosaic-windows .masonry__item:nth-child(5n + 2) {
+  --glass: #c6aa58;
+  --glass-shadow: #55411b;
+}
+.mosaic-windows .masonry__item:nth-child(5n + 3) {
+  --glass: #7d9f80;
+  --glass-shadow: #163f39;
+}
+.mosaic-windows .masonry__item:nth-child(5n + 4) {
+  --glass: #7486be;
+  --glass-shadow: #1e294f;
+}
+.mosaic-windows .masonry__item:nth-child(5n + 5) {
+  --glass: #b383b2;
+  --glass-shadow: #42284d;
+}
+.mosaic-windows .masonry__card {
+  padding: 8px;
+  border: 1px solid var(--glass);
+  border-radius: 125px 125px 8px 8px;
+  background: linear-gradient(145deg, var(--glass), var(--glass-shadow));
+  box-shadow: 0 12px 30px #0004;
+}
+.mosaic-windows .masonry__media {
+  border: 1px solid #f3d6a67a;
+  border-radius: 115px 115px 3px 3px;
+}
+.mosaic-windows .masonry__image {
+  filter: saturate(1.2);
+  object-position: 50% 25%;
+}
+.mosaic-windows .masonry__media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(150deg, transparent 45%, var(--glass) 100%);
+  opacity: 0.32;
+  mix-blend-mode: color;
+}
+.mosaic-windows .masonry__caption {
+  background: linear-gradient(transparent, var(--glass-shadow));
+  padding: 55px 16px 20px;
+  z-index: 1;
+}
+.mosaic-windows .masonry__title {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+}
+.mosaic-windows .masonry__text {
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  color: #fff1d6;
+}
+@media (max-width: 700px) {
+  .hero-grid {
+    padding-block: 38px;
+    gap: 25px;
+  }
+  .hero-copy h1 {
+    font-size: clamp(3rem, 10.8vw, 4.6rem);
+  }
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 14px;
+  }
+  .illustrated-action {
+    width: auto;
+    gap: 8px;
+    padding: 5px;
+    min-height: 65px;
+  }
+  .illustrated-action img {
+    width: 42px;
+    height: 50px;
+    flex-shrink: 0;
+  }
+  .illustrated-action span {
+    font-size: clamp(0.95rem, 3.8vw, 1.25rem);
+  }
+  .mosaic-windows .masonry__card {
+    padding: 6px;
+  }
+}
+/* Placas com as cores de papel e os recortes do mosaico da Sandra. */
+.collection-counts {
+  display: flex;
+  gap: 14px;
+  margin: 24px 0 0;
+  padding: 0;
+}
+.count-square {
+  --paper: #783744;
+  --edge: #ce9391;
+  --patch: 3% 88%;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: clamp(86px, 6.8vw, 104px);
+  aspect-ratio: 1;
+  padding: 7px;
+  color: #fff6e7;
+  background: var(--paper);
+  border: 1px solid var(--edge);
+  border-radius: 3px;
+  box-shadow: 3px 4px 0 #080807a8;
+}
+.count-square::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 3px;
+  background:
+    linear-gradient(130deg, transparent 5%, var(--paper) 73%),
+    url('/assets/marca/textura-mosaico.webp') var(--patch) / 210% auto;
+  opacity: 0.46;
+  border: 1px solid #ffe6ae87;
+}
+.count-categories {
+  --paper: #285649;
+  --edge: #91b9a4;
+  --patch: 95% 82%;
+}
+.count-square dd {
+  margin: 0;
+  font: 500 clamp(2.05rem, 3.1vw, 2.7rem)/0.96 var(--serif);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.count-square dt {
+  font: 500 0.96rem/1.1 var(--serif);
+}
+.hero-actions {
+  flex-wrap: nowrap;
+}
+.illustrated-action {
+  width: min(45%, 223px);
+}
+.hero-copy {
+  min-width: 0;
+}
+.hero-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+@media (max-width: 920px) {
+  .illustrated-action {
+    gap: 9px;
+    padding-right: 8px;
+    width: auto;
+    flex: 1;
+    min-width: 0;
+    min-height: 64px;
+  }
+  .illustrated-action img {
+    width: 42px;
+    height: 49px;
+    flex-shrink: 0;
+  }
+  .illustrated-action span {
+    font-size: 1.14rem;
+  }
+}
+@media (max-width: 700px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .collection-counts {
+    margin-top: 18px;
+    gap: 11px;
+  }
+  .count-square {
+    width: 79px;
+  }
+  .count-square dt {
+    font-size: 0.88rem;
+  }
+  .hero-actions {
+    max-width: 440px;
+  }
+}
+/* O halo acompanha o arco por fora. A máscara deixa o centro e a fotografia livres. */
+@property --sun-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 300deg;
+}
+.mosaic-windows .masonry__card::before,
+.mosaic-windows .masonry__card::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.55s ease;
+}
+.mosaic-windows .masonry__card::before {
+  box-shadow: -4px -4px 14px 1px
+    color-mix(in srgb, var(--glass) 48%, transparent);
+}
+.mosaic-windows .masonry__card::after {
+  padding: 3px;
+  background: conic-gradient(
+    from var(--sun-angle),
+    transparent 0 56%,
+    var(--glass) 66%,
+    #fff0c6 75%,
+    var(--glass) 83%,
+    transparent 94%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+@keyframes window-sunlight {
+  to {
+    --sun-angle: 660deg;
+  }
+}
+@keyframes window-halo {
+  0%,
+  100% {
+    box-shadow: -4px -3px 14px 1px
+      color-mix(in srgb, var(--glass) 48%, transparent);
+  }
+  50% {
+    box-shadow: 4px 2px 17px 1px
+      color-mix(in srgb, var(--glass) 55%, transparent);
+  }
+}
+.mosaic-windows .masonry__card:focus-visible::before {
+  opacity: 0.9;
+  animation: window-halo 4.8s ease-in-out infinite;
+}
+.mosaic-windows .masonry__card:focus-visible::after {
+  opacity: 0.87;
+  animation: window-sunlight 6.8s linear infinite;
+}
+@media (hover: hover) and (pointer: fine) {
+  .mosaic-windows .masonry__card:hover::before {
+    opacity: 0.9;
+    animation: window-halo 4.8s ease-in-out infinite;
+  }
+  .mosaic-windows .masonry__card:hover::after {
+    opacity: 0.87;
+    animation: window-sunlight 6.8s linear infinite;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mosaic-windows .masonry__card:is(:hover, :focus-visible)::before,
+  .mosaic-windows .masonry__card:is(:hover, :focus-visible)::after {
+    animation: none !important;
+  }
+}
+@media (max-width: 380px) {
+  .illustrated-action img {
+    width: 34px;
+    height: 42px;
+  }
+  .illustrated-action span {
+    font-size: 1rem;
+  }
+}

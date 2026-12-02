@@ -1,0 +1,39 @@
+{
+  "id": "padre-pio",
+  "order": 7,
+  "name": "São Pio de Pietrelcina",
+  "short": "Padre Pio",
+  "image": "pio",
+  "years": "1887 — 1968",
+  "banner": {
+    "subtitle": "Frade capuchinho",
+    "quote": "Sou um pobre frade que reza.",
+    "credit": "Frase citada na homilia de canonização de Padre Pio."
+  },
+  "categories": ["padres", "religiosos", "confessores"],
+  "tags": ["Padre", "Religioso"],
+  "place": "Pietrelcina, Itália",
+  "feast": "23 de setembro",
+  "subtitle": "A oração transformada em serviço",
+  "description": "Frade capuchinho que dedicou sua vida à oração, à reconciliação e ao cuidado com os enfermos.",
+  "color": "#a3b293",
+  "height": 360,
+  "sections": [
+    {
+      "id": "historia",
+      "title": "Uma vida de oração",
+      "paragraphs": [
+        "Pio de Pietrelcina foi um sacerdote capuchinho italiano. Seu ministério ficou ligado à celebração da Eucaristia, à oração e ao sacramento da Reconciliação.",
+        "O cuidado com os doentes também marcou sua obra. Seu testemunho continua a reunir pessoas que encontram na oração e no serviço um caminho de fé."
+      ],
+      "artwork": "pio"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Santa Sé · Canonização de Padre Pio",
+      "url": "https://www.vatican.va/content/john-paul-ii/pt/homilies/2002/documents/hf_jp-ii_hom_20020616_padre-pio.html"
+    }
+  ],
+  "popularOrder": 3
+}
